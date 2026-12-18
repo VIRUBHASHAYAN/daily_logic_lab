@@ -1,0 +1,39 @@
+AI in Adobe Photoshop
+=====================
+
+Introduction
+------------
+Artificial Intelligence (AI) has transformed Adobe Photoshop from a purely manual image-editing tool into an intelligent creative assistant. Powered primarily by Adobe Sensei and the Adobe Firefly generative AI engine, these features automate tedious tasks, accelerate workflows, and unlock new creative possibilities that previously required hours of meticulous work.
+
+Key AI Features in Photoshop
+----------------------------
+1. Generative Fill
+   - Allows users to add, remove, or replace objects within an image using simple text prompts.
+   - Automatically matches the perspective, lighting, shadows, and color tone of the original scene.
+
+2. Generative Expand
+   - Extends the borders of an image beyond its original canvas.
+   - Intelligently fills the newly created space with matching content, making it easy to change aspect ratios without cropping out important subjects.
+
+3. Neural Filters
+   - A workspace of AI-powered filters that allow for complex, non-destructive edits in seconds.
+   - Includes tools for Skin Smoothing, Style Transfer, Colorization (for black-and-white photos), Depth Blur, and Smart Portrait adjustments.
+
+4. AI-Powered Selection Tools
+   - Select Subject & Object Selection: Instantly identifies and isolates people, animals, or specific objects with high precision.
+   - Select Sky: Automatically isolates the sky so users can easily replace or adjust it using Sky Replacement.
+
+5. Content-Aware Fill & Remove Tool
+   - Analyzes surrounding pixels to seamlessly erase unwanted distractions, wires, blemishes, or people from a photo.
+
+Benefits of AI in Photoshop
+---------------------------
+- Time Efficiency: Automates repetitive tasks like masking, retouching, and background removal.
+- Accessibility: Lowers the technical barrier, enabling beginners to achieve professional-looking results.
+- Creative Exploration: Lets designers rapidly prototype different concepts, lighting setups, and compositions.
+
+Considerations and Ethics
+-------------------------
+- Content Credentials: Adobe integrates Content Credentials (digital metadata) to help identify when an image has been created or modified using generative AI.
+- Copyright & Training Data: Adobe Firefly is trained on licensed Adobe Stock images, openly licensed content, and public domain material to ensure the outputs are safe for commercial use.
+- Creative Control: While AI speeds up execution, human judgment, artistic direction, and storytelling remain essential to the final result.
