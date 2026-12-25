@@ -1,0 +1,44 @@
+ARTIFICIAL INTELLIGENCE (AI) - CLASS 10 OVERVIEW
+================================================
+
+1. WHAT IS ARTIFICIAL INTELLIGENCE?
+Artificial Intelligence (AI) is a branch of computer science focused on creating smart machines capable of performing tasks that typically require human intelligence. These tasks include learning, reasoning, problem-solving, perception, and understanding language.
+
+2. DOMAINS OF AI
+In the Class 10 curriculum, AI is primarily divided into three core domains based on the type of data the machine processes:
+
+A. Data Science:
+   - Focuses on collecting, analyzing, and interpreting large amounts of numerical or tabular data to find patterns and make predictions.
+   - Example: Price comparison websites, weather forecasting, and sports analytics.
+
+B. Computer Vision (CV):
+   - Enables machines to "see" and understand visual information from the world, such as images and videos.
+   - Example: Face unlock on smartphones, self-driving cars detecting traffic signs, and medical image analysis.
+
+C. Natural Language Processing (NLP):
+   - Allows computers to understand, interpret, and generate human language (both text and speech).
+   - Example: Virtual assistants (Siri, Alexa), chatbots, language translation apps, and email spam filters.
+
+3. THE AI PROJECT CYCLE
+Building an AI solution involves five systematic stages:
+   1. Problem Scoping: Identifying the problem and setting clear goals using the 4Ws Canvas (Who, What, Where, Why).
+   2. Data Acquisition: Gathering reliable and authentic data needed to train the AI model.
+   3. Data Exploration: Visualizing and analyzing the collected data using charts and graphs to spot trends.
+   4. Modeling: Selecting and training the right machine learning algorithm on the data.
+   5. Evaluation: Testing the model's efficiency and accuracy using metrics like Precision, Recall, and F1 Score before deployment.
+
+4. KEY CONCEPTS IN AI
+   - Machine Learning (ML): A subset of AI where machines learn from past data and improve their performance over time without being explicitly programmed for every rule.
+   - Deep Learning (DL): An advanced subset of ML inspired by the human brain's neural networks, capable of handling massive amounts of unstructured data.
+
+5. AI ETHICS
+As AI becomes more common, it is important to address ethical concerns:
+   - Data Privacy: Ensuring personal information collected by AI systems is kept secure.
+   - AI Bias: Making sure training data is fair so the AI does not discriminate based on gender, race, or background.
+   - Transparency: Understanding how an AI model arrives at a specific decision.
+
+6. REAL-WORLD APPLICATIONS
+   - Healthcare: Early detection of diseases and personalized treatment plans.
+   - Education: Smart tutoring systems and automated grading.
+   - Agriculture: Monitoring crop health and predicting yields using drones and sensors.
+   - Entertainment: Personalized movie and music recommendations (e.g., Netflix, Spotify).
